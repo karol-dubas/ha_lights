@@ -219,3 +219,4 @@ __marimo__/
 .vscode
 *de421.bsp
 pc_listener/config.yaml
+*.log.*
